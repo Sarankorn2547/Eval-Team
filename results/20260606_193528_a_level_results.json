@@ -1,0 +1,1109 @@
+{
+  "timestamp": "20260606_193528",
+  "config": {
+    "exam_type": "a_level",
+    "answerable_only": false,
+    "strategy": "direct",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "model": "typhoon-7b",
+    "max_tokens": 512,
+    "max_model_len": 4096,
+    "max_retries": 3,
+    "retry_delay": 2.0,
+    "limit": null
+  },
+  "metrics": {
+    "overall_accuracy": 0.0,
+    "total_questions": 120,
+    "total_correct": 0,
+    "category_analysis": {
+      "a_level": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 120
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": "746",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "747",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "748",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "749",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "750",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "751",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "752",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "753",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "754",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "755",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "756",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "757",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "758",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "759",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "760",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "761",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "762",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "763",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "764",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "765",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "766",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "767",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "768",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "769",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "770",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "920",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "921",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "922",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "923",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "924",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "925",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "926",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "927",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "928",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "929",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "930",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "931",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "932",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "933",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "935",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "936",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "937",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "939",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "940",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "941",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "942",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "943",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "944",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "945",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "946",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "947",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "948",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "949",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "950",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "951",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "952",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "953",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "954",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "955",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "956",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "957",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "958",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "959",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "960",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "961",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "962",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "963",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "964",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "965",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "966",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "967",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "968",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "969",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "970",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "971",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "972",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "973",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "974",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "975",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "976",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "977",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "978",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "979",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "980",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "981",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "982",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "983",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "984",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "985",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "986",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "987",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "988",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "989",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "990",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "991",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "992",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "993",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "994",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "995",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "996",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "997",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "998",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "999",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1000",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1001",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1002",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1003",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1004",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "1005",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "735",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "736",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "737",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "738",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "739",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "740",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "741",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "742",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "743",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "744",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    },
+    {
+      "question_id": "745",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 404 - {'error': {'message': 'The model `typhoon-7b` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}"
+    }
+  ]
+}

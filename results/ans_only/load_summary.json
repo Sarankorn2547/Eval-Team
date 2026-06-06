@@ -1,0 +1,24 @@
+{
+  "exam_type": "all",
+  "answerable_only": true,
+  "total_questions": 1184,
+  "exam_types": [
+    "a_level",
+    "facebook_belebele_th",
+    "investment_consult",
+    "onet_m3_english",
+    "onet_m3_math",
+    "onet_m3_science",
+    "onet_m3_social",
+    "onet_m3_thai",
+    "onet_m6_english",
+    "onet_m6_math",
+    "onet_m6_science",
+    "onet_m6_social",
+    "onet_m6_thai",
+    "tgat",
+    "tpat1",
+    "xcopa_th",
+    "xnli_th"
+  ]
+}

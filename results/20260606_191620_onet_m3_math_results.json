@@ -1,0 +1,186 @@
+{
+  "timestamp": "20260606_191620",
+  "config": {
+    "exam_type": "onet_m3_math",
+    "answerable_only": false,
+    "strategy": "direct",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "model": "datathai-smoke",
+    "max_tokens": 10,
+    "limit": null
+  },
+  "metrics": {
+    "overall_accuracy": 0.0,
+    "total_questions": 20,
+    "total_correct": 0,
+    "category_analysis": {
+      "onet_m3_math": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": "1",
+      "exam_type": "onet_m3_math",
+      "predicted": "e คอมคอม",
+      "ground_truth": "(2) 100 คน",
+      "correct": false,
+      "raw_response": " e คอมคอม"
+    },
+    {
+      "question_id": "2",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชการะโ",
+      "ground_truth": "(4) 1.48 X 10^10 ดอลลาร์",
+      "correct": false,
+      "raw_response": " เชการะโ"
+    },
+    {
+      "question_id": "3",
+      "exam_type": "onet_m3_math",
+      "predicted": "เช่ากไทยมี",
+      "ground_truth": "(3) 2",
+      "correct": false,
+      "raw_response": " เช่ากไทยมีพ"
+    },
+    {
+      "question_id": "4",
+      "exam_type": "onet_m3_math",
+      "predicted": "สอว่อระ",
+      "ground_truth": "(2) -1",
+      "correct": false,
+      "raw_response": " สอว่อระ"
+    },
+    {
+      "question_id": "5",
+      "exam_type": "onet_m3_math",
+      "predicted": "",
+      "ground_truth": "(3) ถ้าซื้อทองในวันที่ 1 ตุลาคม แล้วขายในวันที่ 6 ตุลาคม จะได้กำไรมากกว่าขายในวันที่ 11 ตุลาคม",
+      "correct": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 2 output tokens and your prompt contains at least 511 input tokens, for a total of at least 513 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=511)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"
+    },
+    {
+      "question_id": "6",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกาง\n\nตอ",
+      "ground_truth": "(2) 300 ตารางเมตร",
+      "correct": false,
+      "raw_response": " เชกาง\n\nตอ"
+    },
+    {
+      "question_id": "7",
+      "exam_type": "onet_m3_math",
+      "predicted": "เช่ออมคอ",
+      "ground_truth": "(1) 15 ก้อน",
+      "correct": false,
+      "raw_response": " เช่ออมคอ"
+    },
+    {
+      "question_id": "8",
+      "exam_type": "onet_m3_math",
+      "predicted": "�ียียนร",
+      "ground_truth": "(3) 43",
+      "correct": false,
+      "raw_response": " �ียียนร"
+    },
+    {
+      "question_id": "9",
+      "exam_type": "onet_m3_math",
+      "predicted": "เรียียีเท",
+      "ground_truth": "(1) 33/7 ลูกบาศก์เมตร",
+      "correct": false,
+      "raw_response": " เรียียีเท"
+    },
+    {
+      "question_id": "10",
+      "exam_type": "onet_m3_math",
+      "predicted": "งเทคอมค",
+      "ground_truth": "(4) 360 ตารางเมตร",
+      "correct": false,
+      "raw_response": " งเทคอมค"
+    },
+    {
+      "question_id": "11",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกงเของข",
+      "ground_truth": "(1) 5 หน่วย",
+      "correct": false,
+      "raw_response": " เชกงเของข"
+    },
+    {
+      "question_id": "12",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกอ่อมู",
+      "ground_truth": "(3) 60√3-60 เมตร",
+      "correct": false,
+      "raw_response": " เชกอ่อมู"
+    },
+    {
+      "question_id": "13",
+      "exam_type": "onet_m3_math",
+      "predicted": "ร�ับ: เตอม",
+      "ground_truth": "(2) Pi/2 หน่วย",
+      "correct": false,
+      "raw_response": "ร�ับ: เตอม"
+    },
+    {
+      "question_id": "14",
+      "exam_type": "onet_m3_math",
+      "predicted": "�อภาษาอับ:",
+      "ground_truth": "(1) การสะท้อนจุด A(1 , 2) โดยมีเส้นสะท้อนเป็นแกน X จะได้จุด A' (-I , -2)",
+      "correct": false,
+      "raw_response": "�อภาษาอับ: "
+    },
+    {
+      "question_id": "15",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกวหวงช",
+      "ground_truth": "(2) 11",
+      "correct": false,
+      "raw_response": " เชกวหวงช"
+    },
+    {
+      "question_id": "16",
+      "exam_type": "onet_m3_math",
+      "predicted": "ที่ช่อ�ัค",
+      "ground_truth": "(3) 7/10",
+      "correct": false,
+      "raw_response": " ที่ช่อ�ัค"
+    },
+    {
+      "question_id": "17",
+      "exam_type": "onet_m3_math",
+      "predicted": "�อคำอม",
+      "ground_truth": "8",
+      "correct": false,
+      "raw_response": " �อคำอม"
+    },
+    {
+      "question_id": "18",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกสคร",
+      "ground_truth": "100",
+      "correct": false,
+      "raw_response": " เชกสคร\n\n"
+    },
+    {
+      "question_id": "19",
+      "exam_type": "onet_m3_math",
+      "predicted": "�ารไทยมีห",
+      "ground_truth": "128",
+      "correct": false,
+      "raw_response": " �ารไทยมีห"
+    },
+    {
+      "question_id": "20",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกงเทคร",
+      "ground_truth": "36",
+      "correct": false,
+      "raw_response": " เชกงเทคร"
+    }
+  ]
+}

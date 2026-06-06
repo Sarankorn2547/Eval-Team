@@ -1,0 +1,1106 @@
+{
+  "timestamp": "20260606_192219",
+  "config": {
+    "exam_type": "a_level",
+    "answerable_only": false,
+    "strategy": "direct",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "model": "datathai-smoke",
+    "max_tokens": 512,
+    "limit": null
+  },
+  "metrics": {
+    "overall_accuracy": 0.0,
+    "total_questions": 120,
+    "total_correct": 0,
+    "category_analysis": {
+      "a_level": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 120
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": "746",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 507 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=507)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "747",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 350 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=350)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "748",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 401 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=401)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "749",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 578 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=578)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "750",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 199 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=199)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "751",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 563 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=563)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "752",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 726 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=726)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "753",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 804 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=804)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "754",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 247 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=247)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "755",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 739 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=739)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "756",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 623 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=623)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "757",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 833 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=833)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "758",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 614 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=614)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "759",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 728 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=728)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "760",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 715 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=715)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "761",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 510 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=510)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "762",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 449 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=449)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "763",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 639 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=639)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "764",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 556 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=556)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "765",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 868 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=868)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "766",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1242 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1242)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "767",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 505 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=505)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "768",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 366 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=366)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "769",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 491 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=491)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "770",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 476 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=476)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "920",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 547 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=547)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "921",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 393 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=393)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "922",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1446 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1446)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "923",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1600 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1600)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "924",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 595 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=595)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "925",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 672 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=672)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "926",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 736 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=736)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "927",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 928 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=928)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "928",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 610 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=610)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "929",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 748 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=748)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "930",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 821 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=821)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "931",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 587 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=587)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "932",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 678 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=678)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "933",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 2120 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=2120)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "935",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 600 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=600)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "936",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 651 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=651)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "937",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 691 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=691)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "939",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 649 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=649)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "940",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 660 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=660)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "941",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 721 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=721)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "942",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 693 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=693)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "943",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 694 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=694)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "944",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 771 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=771)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "945",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 865 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=865)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "946",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 839 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=839)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "947",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 863 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=863)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "948",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1696 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1696)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "949",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1715 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1715)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "950",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1693 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1693)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "951",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1588 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1588)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "952",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1699 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1699)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "953",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1698 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1698)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "954",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1762 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1762)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "955",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1762 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1762)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "956",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3527 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3527)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "957",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3731 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3731)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "958",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3380 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3380)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "959",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3508 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3508)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "960",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3335 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3335)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "961",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3414 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3414)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "962",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3415 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3415)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "963",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3488 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3488)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "964",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3365 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3365)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "965",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3472 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3472)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "966",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1513 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1513)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "967",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1316 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1316)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "968",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1582 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1582)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "969",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1555 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1555)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "970",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1593 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1593)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "971",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1590 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1590)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "972",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1598 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1598)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "973",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1670 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1670)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "974",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 498 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=498)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "975",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 381 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=381)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "976",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 642 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=642)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "977",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 399 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=399)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "978",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 451 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=451)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "979",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 414 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=414)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "980",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3753 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3753)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "981",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3688 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3688)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "982",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3802 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3802)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "983",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3563 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3563)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "984",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3747 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3747)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "985",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 3622 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=3622)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "986",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 990 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=990)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "987",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1048 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1048)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "988",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 974 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=974)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "989",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 963 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=963)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "990",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 965 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=965)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "991",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 851 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=851)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "992",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 880 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=880)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "993",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 893 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=893)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "994",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 955 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=955)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "995",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 948 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=948)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "996",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1047 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1047)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "997",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1054 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1054)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "998",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1016 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1016)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "999",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 992 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=992)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1000",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1046 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1046)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1001",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 869 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=869)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1002",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 694 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=694)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1003",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 762 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=762)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1004",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 698 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=698)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "1005",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 666 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=666)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "735",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 526 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=526)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "736",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 476 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=476)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "737",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 190 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=190)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "738",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 667 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=667)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "739",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 462 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=462)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "740",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(2)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 698 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=698)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "741",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 780 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=780)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "742",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(1)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 1265 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=1265)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "743",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 507 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=507)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "744",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 523 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=523)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    },
+    {
+      "question_id": "745",
+      "exam_type": "a_level",
+      "predicted": "",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 512 output tokens and your prompt contains 411 characters (more than 0 characters, which is the upper bound for 0 input tokens). Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_text, value=411)\", 'type': 'BadRequestError', 'param': 'input_text', 'code': 400}}"
+    }
+  ]
+}

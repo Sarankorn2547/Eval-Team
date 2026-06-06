@@ -1,0 +1,74 @@
+{
+  "timestamp": "20260606_192511",
+  "config": {
+    "exam_type": "a_level",
+    "answerable_only": false,
+    "strategy": "direct",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "model": "datathai-smoke",
+    "max_tokens": 32,
+    "max_model_len": 512,
+    "max_retries": 3,
+    "retry_delay": 2.0,
+    "limit": 5
+  },
+  "metrics": {
+    "overall_accuracy": 0.0,
+    "total_questions": 5,
+    "total_correct": 0,
+    "category_analysis": {
+      "a_level": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 5
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": "746",
+      "exam_type": "a_level",
+      "predicted": "<|extra_20",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": true,
+      "raw_response": "<|extra_2048|><|extra_2892|><|extra_958|><|extra_3323|><|extra_1483|><|extra_3380|><|extra_1023|><|extra_2451|><|extra_1104|><|extra_1733|><|extra_1138|><|extra_449|><|extra_2267|><|extra_419|><|extra_1556|><|extra_2862|>\f<|extra_3116|><|extra_1940|>b<|extra_3508|><|extra_396|>�างโ�<|extra_3248|><|extra_1841|>or<|extra_3038|><|extra_1455|><|extra_1284|><|extra_804|><|extra_807|>"
+    },
+    {
+      "question_id": "747",
+      "exam_type": "a_level",
+      "predicted": "<|extra_24",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": true,
+      "raw_response": "<|extra_2402|>�ลภาษา<|extra_992|><|extra_2167|><|extra_1263|><|extra_1936|><|extra_3259|><|extra_2128|><|extra_639|><|extra_256|><|extra_3430|><|extra_682|><|extra_623|><|extra_194|><|extra_2902|><|extra_1082|><|extra_137|><|extra_2239|><|extra_3469|><|extra_3432|><|extra_258|>�<|extra_1897|><|extra_1482|><|extra_2060|>\u001a\t<|extra_1403|><|extra_2628|><|extra_3145|><|extra_2817|>"
+    },
+    {
+      "question_id": "748",
+      "exam_type": "a_level",
+      "predicted": "<|extra_22",
+      "ground_truth": "(3)",
+      "correct": false,
+      "truncated": true,
+      "raw_response": "<|extra_2272|><|extra_3335|><|extra_562|><|extra_3102|><|extra_61|><|extra_2083|><|extra_2285|><|extra_2295|><|extra_3129|><|extra_1132|>�า�<|extra_435|>ng<|extra_3060|><|extra_2282|><|extra_3070|><|extra_406|><|extra_34|><|extra_475|><|extra_3206|><|extra_673|><|extra_1561|><|extra_591|><|extra_1256|><|extra_841|><|extra_2278|><|extra_1910|>�<|extra_999|><|extra_999|><|extra_2027|><|extra_2143|>"
+    },
+    {
+      "question_id": "749",
+      "exam_type": "a_level",
+      "predicted": "<|extra_25",
+      "ground_truth": "(5)",
+      "correct": false,
+      "truncated": true,
+      "raw_response": "<|extra_251|><|extra_2786|><|extra_378|><|extra_2523|>�<|extra_660|><|extra_23|><|extra_263|><|extra_1349|><|extra_575|><|extra_970|><|extra_1808|><|extra_3278|><|extra_1685|><|extra_420|><|extra_838|><|extra_3009|><|extra_98|><|extra_866|><|extra_3515|>�<|extra_2912|>�'<|extra_794|>\u0003<|extra_472|><|extra_2464|><|extra_1331|><|extra_1910|><|extra_3252|><|extra_1608|>"
+    },
+    {
+      "question_id": "750",
+      "exam_type": "a_level",
+      "predicted": "เปรคอมียีย",
+      "ground_truth": "(4)",
+      "correct": false,
+      "truncated": false,
+      "raw_response": " เปรคอมียียียีทรลอง\n\nถายอ:�ร\nต"
+    }
+  ]
+}

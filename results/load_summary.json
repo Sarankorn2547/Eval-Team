@@ -1,0 +1,8 @@
+{
+  "exam_type": "a_level",
+  "answerable_only": false,
+  "total_questions": 120,
+  "exam_types": [
+    "a_level"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "timestamp": "20260606_191542",
+  "config": {
+    "exam_type": "onet_m3_math",
+    "answerable_only": false,
+    "strategy": "direct",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "model": "datathai-smoke",
+    "max_tokens": 10,
+    "limit": null
+  },
+  "metrics": {
+    "overall_accuracy": 0.0,
+    "total_questions": 20,
+    "total_correct": 0,
+    "category_analysis": {
+      "onet_m3_math": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "question_id": "1",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกสคอมี",
+      "ground_truth": "(2) 100 คน",
+      "correct": false,
+      "raw_response": " เชกสคอมี"
+    },
+    {
+      "question_id": "2",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกานหาร",
+      "ground_truth": "(4) 1.48 X 10^10 ดอลลาร์",
+      "correct": false,
+      "raw_response": " เชกานหาร"
+    },
+    {
+      "question_id": "3",
+      "exam_type": "onet_m3_math",
+      "predicted": ": เช่�: เช",
+      "ground_truth": "(3) 2",
+      "correct": false,
+      "raw_response": ": เช่�: เช"
+    },
+    {
+      "question_id": "4",
+      "exam_type": "onet_m3_math",
+      "predicted": "เร�อมูลว",
+      "ground_truth": "(2) -1",
+      "correct": false,
+      "raw_response": " เร�อมูลว"
+    },
+    {
+      "question_id": "5",
+      "exam_type": "onet_m3_math",
+      "predicted": "",
+      "ground_truth": "(3) ถ้าซื้อทองในวันที่ 1 ตุลาคม แล้วขายในวันที่ 6 ตุลาคม จะได้กำไรมากกว่าขายในวันที่ 11 ตุลาคม",
+      "correct": false,
+      "raw_response": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 512 tokens. However, you requested 9 output tokens and your prompt contains at least 504 input tokens, for a total of at least 513 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=504)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"
+    },
+    {
+      "question_id": "6",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกออมิว",
+      "ground_truth": "(2) 300 ตารางเมตร",
+      "correct": false,
+      "raw_response": " เชกออมิว"
+    },
+    {
+      "question_id": "7",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกสคร\nต",
+      "ground_truth": "(1) 15 ก้อน",
+      "correct": false,
+      "raw_response": " เชกสคร\nต"
+    },
+    {
+      "question_id": "8",
+      "exam_type": "onet_m3_math",
+      "predicted": "อมียียียี",
+      "ground_truth": "(3) 43",
+      "correct": false,
+      "raw_response": " อมียียียี"
+    },
+    {
+      "question_id": "9",
+      "exam_type": "onet_m3_math",
+      "predicted": "เรียียียี",
+      "ground_truth": "(1) 33/7 ลูกบาศก์เมตร",
+      "correct": false,
+      "raw_response": " เรียียียี"
+    },
+    {
+      "question_id": "10",
+      "exam_type": "onet_m3_math",
+      "predicted": "อมครับ:",
+      "ground_truth": "(4) 360 ตารางเมตร",
+      "correct": false,
+      "raw_response": " อมครับ: "
+    },
+    {
+      "question_id": "11",
+      "exam_type": "onet_m3_math",
+      "predicted": "เช่<|extra",
+      "ground_truth": "(1) 5 หน่วย",
+      "correct": false,
+      "raw_response": " เช่<|extra_938|><|extra_3279|><|extra_1927|>\u0003<|extra_2536|><|extra_877|>"
+    },
+    {
+      "question_id": "12",
+      "exam_type": "onet_m3_math",
+      "predicted": "�านะไร +",
+      "ground_truth": "(3) 60√3-60 เมตร",
+      "correct": false,
+      "raw_response": "�านะไร + "
+    },
+    {
+      "question_id": "13",
+      "exam_type": "onet_m3_math",
+      "predicted": "เรายอมคร",
+      "ground_truth": "(2) Pi/2 หน่วย",
+      "correct": false,
+      "raw_response": " เรายอมคร"
+    },
+    {
+      "question_id": "14",
+      "exam_type": "onet_m3_math",
+      "predicted": "อมียีย�กส",
+      "ground_truth": "(1) การสะท้อนจุด A(1 , 2) โดยมีเส้นสะท้อนเป็นแกน X จะได้จุด A' (-I , -2)",
+      "correct": false,
+      "raw_response": " อมียีย�กส"
+    },
+    {
+      "question_id": "15",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกสะไร",
+      "ground_truth": "(2) 11",
+      "correct": false,
+      "raw_response": " เชกสะไร"
+    },
+    {
+      "question_id": "16",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกาอับ:",
+      "ground_truth": "(3) 7/10",
+      "correct": false,
+      "raw_response": " เชกาอับ: "
+    },
+    {
+      "question_id": "17",
+      "exam_type": "onet_m3_math",
+      "predicted": "เขนอมคข",
+      "ground_truth": "8",
+      "correct": false,
+      "raw_response": " เขนอมคข"
+    },
+    {
+      "question_id": "18",
+      "exam_type": "onet_m3_math",
+      "predicted": "คขนโ้อม",
+      "ground_truth": "100",
+      "correct": false,
+      "raw_response": " คขนโ้อม"
+    },
+    {
+      "question_id": "19",
+      "exam_type": "onet_m3_math",
+      "predicted": "Artificial",
+      "ground_truth": "128",
+      "correct": false,
+      "raw_response": " Artificial i"
+    },
+    {
+      "question_id": "20",
+      "exam_type": "onet_m3_math",
+      "predicted": "เชกงเของค",
+      "ground_truth": "36",
+      "correct": false,
+      "raw_response": " เชกงเของค"
+    }
+  ]
+}
